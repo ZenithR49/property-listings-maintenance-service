@@ -1,7 +1,5 @@
 # Property listings with maintenance reminders
 
-I run this as a solo SaaS founder. Infrai gives me one key and one api for every capability, so I skip the second signup when a feature needs storage or a cron.
-
 Run the service with a JSON request on stdin. It merges records from separate property feeds, keeps the lowest rent per normalized address, and carries forward maintenance and inspection reminders. The output is a compact JSON response suitable for a privacy-conscious care or housing operations tool.
 
 ```bash
